@@ -1,0 +1,265 @@
+body{ 
+    margin: 0;
+    background-color: #F6F2EA;
+}
+h1{ 
+    margin: 0;
+}
+
+.clear{
+    clear: both;
+}
+
+
+/* home */
+
+#home{
+    padding: 50px 50px 0;
+    height: 100vh;
+    background-image: url(imgs/images/imgi_13_dina-seafood-1.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+#home .card{
+    width: 35%;
+    float: left;
+    height: 100%;
+    position: relative;
+}
+#home .card h1{ 
+     font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 112px;
+    color: RGB(39, 78, 186);
+}
+
+#home .card button{ 
+    border: 3px solid red;
+    background: none;
+    font-size: 20px;
+    color: rgb(255, 91, 91);
+    position: absolute;
+    bottom: 0;
+    padding: 10px 20px;
+}
+
+#home .card button:hover{ 
+    border: 3px solid red;
+background-color: red;  
+  font-size: 20px;
+    color: white;
+    position: absolute;
+    bottom: 0;
+    padding: 10px 20px;
+    transition: .5s;
+}
+
+#home .wecome{
+    width: 35%;
+    float: right;
+}
+
+#home .wecome p{
+     font-family: "Raleway", sans-serif;
+font-weight: 400;
+font-size: 24px;
+line-height: 40px;
+font-style: italic;
+color: RGB(31, 53, 113);
+margin-bottom: 50px;
+}
+
+#home .wecome h3{
+     font-family: "Raleway", sans-serif;
+font-weight: 500;
+font-size: 14px;
+color:RGB(39, 78, 186);
+text-decoration: underline;
+}
+
+#home .wecome ul{
+list-style: none;
+padding-left: 0;
+margin-bottom: 50px;
+}
+
+#home .wecome ul li{
+    margin-bottom: 10px;
+color: RGB(31, 53, 113);
+     font-family: "Raleway", sans-serif;
+     font-weight: 400;
+font-size: 16px;
+
+
+}
+
+
+/* gallery */
+#galery{
+
+}
+
+.item-galery{
+    width: 25%;
+    float: left;
+}
+.item-galery img{
+    width: 100%;
+    display: block;
+}
+
+/* family */
+
+#family{
+    padding: 50px;
+}
+#family .family-item{
+width: 45%;
+float: left;
+}
+#family .family-item span{
+color: RGB(39, 78, 186);
+     font-family: "Raleway", sans-serif;
+     font-weight: 500;
+font-size: 14px;
+text-decoration: underline;
+}
+#family .family-item p{
+color: RGB(31, 53, 113);
+     font-family: "Raleway", sans-serif;
+     font-weight: 400;
+font-size: 16px;
+margin-bottom: 50px;
+line-height: 30px;
+}
+
+#family .family-trad{
+width: 45%;
+float: right;
+}
+
+#family .family-trad span{
+color: RGB(39, 78, 186);
+     font-family: "Raleway", sans-serif;
+     font-weight: 500;
+font-size: 14px;
+text-decoration: underline;
+}
+
+#family .family-trad h2{
+ font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: RGB(39, 78, 186);
+    margin-top: 0;
+}
+
+#family .family-trad p{
+color: RGB(31, 53, 113);
+     font-family: "Raleway", sans-serif;
+     font-weight: 400;
+font-size: 16px;
+line-height: 30px;
+margin-bottom: 30px;
+}
+#family .family-trad button{
+ border: 3px solid red;
+    background: none;
+    font-size: 20px;
+    color: rgb(255, 91, 91);
+    padding: 10px 20px;
+}
+
+#family .family-trad button:hover{
+  border: 3px solid red;
+background-color: red;  
+  font-size: 20px;
+    color: white;
+    padding: 10px 20px;
+    transition: .5s;
+}
+
+/* start images */
+
+#images{
+margin-bottom: 50px;
+}
+
+#images .container{
+    width: 90%;
+    margin:50px auto;
+
+}
+
+#images .container .images-item{
+    width: 25%;
+    float: left;
+text-align: center;
+
+}
+
+#images .container .images-item img{
+    width: 50%;
+   
+}
+
+/* start menu */
+
+#menu{
+    text-align: center;
+    margin-top: 50px;
+padding-top: 50px;
+}
+
+#menu .menu-container{
+    width: 90%;
+margin:50px auto;
+}
+
+#menu .menu-container .menu-item{
+    width: 33.3%;
+    float: left;
+}
+
+#menu .menu-container span{
+ color: RGB(39, 78, 186);
+     font-family: "Raleway", sans-serif;
+     font-weight: 500;
+font-size: 14px;
+text-decoration: underline;
+}
+#menu .menu-container h2{
+ font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: RGB(39, 78, 186);
+    margin-top: 0;
+}
+
+#menu .menu-container .menu-item h3{
+ font-family: "Playfair Display", serif;
+font-weight: 600;
+font-size: 16px;
+color: RGB(39, 78, 186);
+}
+
+#menu .menu-container .menu-item p{
+  font-family: "Raleway", sans-serif;
+     font-weight:400;
+font-size: 14px;
+color: RGB(31, 53, 113);
+}
+#menu .menu-container .menu-item span{
+  font-family: "Raleway", sans-serif;
+     font-weight:600;
+font-size: 14px;
+color: RGB(234, 42, 61);
+text-decoration: none;
+}
+
+
